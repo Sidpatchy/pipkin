@@ -77,56 +77,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "courtyards_overlap|178749300|122275300|088ed92c-0a40-4a0c-b000-ddf0d54e2b88|d39c63bd-8a7b-496b-9f0c-83ce89367c5b",
-          "OK"
-        ],
-        [
-          "starved_thermal|164000000|126225000|7018b232-ccd6-45aa-9047-b7f65c7fc882|a6b210f1-cd81-4454-8b83-f3f0693b46a6|F.Cu",
-          "OK"
-        ],
-        [
-          "starved_thermal|171825000|117500000|7018b232-ccd6-45aa-9047-b7f65c7fc882|b7165ab1-37b5-492a-9b44-97b73f54c105|F.Cu",
-          "OK"
-        ],
-        [
-          "starved_thermal|173080000|131000000|7018b232-ccd6-45aa-9047-b7f65c7fc882|9c15078f-fc15-46aa-9f22-8fb2d3b44628|F.Cu",
-          "OK"
-        ],
-        [
-          "starved_thermal|173286001|124582101|7018b232-ccd6-45aa-9047-b7f65c7fc882|18bf4400-a006-45d8-bfa4-11755d33db91|F.Cu",
-          "OK"
-        ],
-        [
-          "starved_thermal|176500100|124204800|7018b232-ccd6-45aa-9047-b7f65c7fc882|dc0e825c-ece8-4b92-9ead-d433b515d25a|F.Cu",
-          "OK"
-        ],
-        [
-          "starved_thermal|176660600|126700300|7018b232-ccd6-45aa-9047-b7f65c7fc882|6c368dfe-46bc-4ebe-b6c0-10692fb3b3a2|F.Cu",
-          "OK"
-        ],
-        [
-          "starved_thermal|177500000|115500000|7018b232-ccd6-45aa-9047-b7f65c7fc882|dacd86cb-861b-443d-bb81-06c2082c8973|B.Cu",
-          "OK"
-        ],
-        [
-          "starved_thermal|180660600|127710300|7018b232-ccd6-45aa-9047-b7f65c7fc882|4b0e993e-c790-480b-9c7c-c16b85ba1e5b|F.Cu",
-          "OK"
-        ],
-        [
-          "starved_thermal|182160600|119750300|7018b232-ccd6-45aa-9047-b7f65c7fc882|801b97c9-12cf-43c9-8f17-91e485c3d69a|F.Cu",
-          "OK"
-        ],
-        [
-          "starved_thermal|184500000|115500000|7018b232-ccd6-45aa-9047-b7f65c7fc882|fc84aaba-91a3-4778-82ba-e98de1121c09|B.Cu",
-          "OOK"
-        ],
-        [
-          "starved_thermal|184500000|115500000|7018b232-ccd6-45aa-9047-b7f65c7fc882|fc84aaba-91a3-4778-82ba-e98de1121c09|F.Cu",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -216,7 +167,7 @@
         "min_track_width": 0.19,
         "min_via_annular_width": 0.05,
         "min_via_diameter": 0.4,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -594,7 +545,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.19,
+        "clearance": 0.16,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -613,7 +564,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.19,
+        "clearance": 0.16,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,

@@ -5577,7 +5577,7 @@
 		)
 		(uuid "1df7cfdb-d263-44cf-ac92-7e6ce8b5d8cf")
 	)
-	(label "DI02"
+	(label "DI03"
 		(at 179.07 78.74 0)
 		(effects
 			(font
@@ -5857,7 +5857,7 @@
 		)
 		(uuid "b8d90a14-b47a-4c5c-85e8-ce192722f796")
 	)
-	(label "DI03"
+	(label "DI02"
 		(at 179.07 74.93 0)
 		(effects
 			(font
