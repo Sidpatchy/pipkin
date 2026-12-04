@@ -77,7 +77,28 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|178749300|122275300|088ed92c-0a40-4a0c-b000-ddf0d54e2b88|d39c63bd-8a7b-496b-9f0c-83ce89367c5b",
+          "OK"
+        ],
+        [
+          "starved_thermal|164000000|126225000|7018b232-ccd6-45aa-9047-b7f65c7fc882|a6b210f1-cd81-4454-8b83-f3f0693b46a6|F.Cu",
+          "OK"
+        ],
+        [
+          "starved_thermal|166500000|127000000|7018b232-ccd6-45aa-9047-b7f65c7fc882|a1f5be1e-aac1-475f-9ba0-ed6454b9ff91|F.Cu",
+          "OK"
+        ],
+        [
+          "starved_thermal|182160600|119750300|7018b232-ccd6-45aa-9047-b7f65c7fc882|801b97c9-12cf-43c9-8f17-91e485c3d69a|F.Cu",
+          "OK"
+        ],
+        [
+          "starved_thermal|184500000|115500000|7018b232-ccd6-45aa-9047-b7f65c7fc882|fc84aaba-91a3-4778-82ba-e98de1121c09|B.Cu",
+          "OK"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -143,7 +164,7 @@
         "tuning_profile_track_geometries": "ignore",
         "unconnected_items": "error",
         "unresolved_variable": "error",
-        "via_dangling": "warning",
+        "via_dangling": "ignore",
         "zone_has_empty_net": "error",
         "zones_intersect": "error"
       },
